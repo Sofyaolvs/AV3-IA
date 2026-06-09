@@ -8,13 +8,12 @@ Execute: python AV3_Main.py
 """
 
 import sys
-import io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
-
-
-import sys
 import os
 import time
+
+# Garante saída UTF-8 no Windows sem criar wrapper duplo
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 import numpy as np
 import random
 

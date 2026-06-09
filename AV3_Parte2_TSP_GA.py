@@ -10,11 +10,6 @@ Ponto 0       : depósito/origem (0, 0, 0)
 =============================================================
 """
 
-import sys
-import io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
-
-
 import numpy as np
 import pandas as pd
 import random

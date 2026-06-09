@@ -11,11 +11,6 @@ Função objetivo: f(x) = 28 - h(x)  ->  MAXIMIZAR
 =============================================================
 """
 
-import sys
-import io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
-
-
 import numpy as np
 import random
 import time

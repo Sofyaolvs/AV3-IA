@@ -1,16 +1,10 @@
 """
 =============================================================
-AV3 -- Inteligência Artificial -- UNIFOR
-Parte 1: Otimização Contínua
+Pt 1: Otimização Contínua
 Algoritmos: Hill Climbing | LRS | GRS
 Funções: F1-F6 | 100 rodadas | 1000 iterações
 =============================================================
 """
-
-import sys
-import io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
-
 
 import numpy as np
 import pandas as pd

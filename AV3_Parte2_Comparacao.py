@@ -1,21 +1,16 @@
 """
 =============================================================
 AV3 -- Inteligência Artificial -- UNIFOR
-Parte 2.3: Comparação de Métodos -- Rastrigin n=50
+Pt 2.3: Comparação de Métodos -- Rastrigin n=50
 =============================================================
 Problema : f(x) = 10·n + _[ xi² - 10·cos(pi·xi) ]
            n = 50, xi _ [-5.12, 5.12]
            Ótimo global: f = 0 em x = (0,...,0)
 
 Método 1 : GA não-canônico com SBX (eta=1) + mutação gaussiana
-Método 2 : LRS (melhor busca local da Parte 1 para funções contínuas)
+Método 2 : LRS (melhor busca local da pt 1 para funções contínuas)
 =============================================================
 """
-
-import sys
-import io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
-
 
 import numpy as np
 import random
